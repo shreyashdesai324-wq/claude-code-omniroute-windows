@@ -67,3 +67,11 @@ These are new examples. Private conversations, credentials and raw shell history
 2. “Explain how Python collects arguments in def add(a, *b). Trace the total for add(2, 3, 5).”
 3. “Review my Student Management System attendance logic for duplicate entries. Suggest three tests before making any edits.”
 4. “Help me interpret a failed localhost port check on Windows. Start with read-only diagnostics and explain each result.”
+
+## Verification reports
+
+These images summarize the laptop checks. They were generated from the results and are not original installation screenshots.
+
+![Installed versions](tools.png)
+
+![Router status](router.png)
